@@ -2,9 +2,16 @@
 
 # Hi, I'm Sudhanshu Srivastava
 
-### Senior Data Scientist @ Michigan Medicine · AI for ECG · PhD in Multi-Agent RL & Causal ML
+### Senior Data Scientist @ Michigan Medicine · Foundation AI Models for ECG
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Senior+Data+Scientist+%40+Michigan+Medicine;AI-ECG+%C2%B7+Deep+Learning+on+Electrocardiograms;PhD+%C2%B7+Multi-Agent+RL+%C2%B7+Causal+ML;Researcher+who+ships%2C+engineer+who+publishes&font=Fira+Code&center=true&width=820&height=45&color=58a6ff&size=18)](https://github.com/sudsho)
+<a href="https://github.com/sudsho">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudsho/sudsho/output/contributions-dark.svg">
+    <img alt="GitHub contributions in the last year" src="https://raw.githubusercontent.com/sudsho/sudsho/output/contributions-light.svg">
+  </picture>
+</a>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Senior+Data+Scientist+%40+Michigan+Medicine;Foundation+AI+Models+for+ECG;Cardiometabolic+Disease+%C2%B7+Women%27s+Heart+Health;PhD+%C2%B7+Multi-Agent+RL+%C2%B7+Causal+ML&font=Fira+Code&center=true&width=820&height=45&color=58a6ff&size=18)](https://github.com/sudsho)
 
 **Publications in IISE, IJPR, ESWA, Nature Sci. Reports · 8+ years in research and industry**
 
@@ -17,21 +24,9 @@
 
 ---
 
-## 📈 GitHub Activity
-
-<div align="center">
-
-[![Contribution graph](https://ghchart.rshah.org/sudsho)](https://github.com/sudsho)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=sudsho&theme=dark&hide_border=true)](https://github.com/sudsho)
-
-</div>
-
----
-
 ## 🫀 What I'm Working On
 
-I'm a **Senior Data Scientist at Michigan Medicine** (University of Michigan), working on **AI for ECG**: deep learning models built on electrocardiogram data. I bring my background in reinforcement learning, causal ML, and production MLOps to clinical AI.
+I'm a **Senior Data Scientist at Michigan Medicine**, where I'm developing **foundational AI models to advance ECG-based detection and endotyping of cardiometabolic diseases**, with a particular focus on **women's cardiovascular health**. By leveraging large-scale clinical datasets, deep learning, and scalable computational infrastructure, my work aims to bridge cutting-edge AI research and clinical practice, enabling more precise disease characterization, personalized risk assessment, and data-driven healthcare decision-making.
 
 ---
 
@@ -196,6 +191,8 @@ Each links to the repo README with problem statement, dataset, approach, and how
 <summary><b>📊 More GitHub Stats</b></summary>
 
 <div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=sudsho&theme=dark&hide_border=true)](https://github.com/sudsho)
 
 [![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sudsho&theme=github_dark)](https://github.com/sudsho)
 
