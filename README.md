@@ -2,65 +2,81 @@
 
 # Hi, I'm Sudhanshu Srivastava
 
-### Machine Learning Engineer · AI Researcher · Reinforcement Learning Specialist
+### Senior Data Scientist @ Michigan Medicine · AI for ECG · PhD in Multi-Agent RL & Causal ML
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hierarchical+Multi-Agent+RL+for+Manufacturing;Causal+ML+%C2%B7+LLM+Post-training+%C2%B7+MLOps;Publications+in+IISE%2C+IJPR%2C+Nature+Sci.+Reports;Researcher+who+ships%2C+engineer+who+publishes&font=Fira+Code&center=true&width=820&height=45&color=58a6ff&size=18)](https://github.com/sudsho)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Senior+Data+Scientist+%40+Michigan+Medicine;AI-ECG+%C2%B7+Deep+Learning+on+Electrocardiograms;PhD+%C2%B7+Multi-Agent+RL+%C2%B7+Causal+ML;Researcher+who+ships%2C+engineer+who+publishes&font=Fira+Code&center=true&width=820&height=45&color=58a6ff&size=18)](https://github.com/sudsho)
 
-**Publications in IISE, IJPR, ESWA, Nature Sci. Reports · 8+ years research and industry · Open to full-time roles**
+**Publications in IISE, IJPR, ESWA, Nature Sci. Reports · 8+ years in research and industry**
 
 [![Website](https://img.shields.io/badge/Portfolio-sudsho.github.io-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://sudsho.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sudhanshusri)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=hu5imaoAAAAJ&hl=en)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudhanshu.iit.bit@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2C2D72?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://sudsho.github.io)
 
 </div>
 
 ---
 
-## ⚡ TL;DR
+## 📈 GitHub Activity
 
-> **Researcher who ships. Engineer who publishes.**
->
-> PhD candidate building hierarchical multi-agent RL and causal ML for Fortune 500 manufacturing (IBM GOALI). Comfortable owning the full stack: data engineering, training, distributed serving, monitoring, A/B testing, write-up. 60+ portfolio repos on GitHub across classical ML, deep learning, RL, LLMs, and MLOps.
+<div align="center">
 
----
+[![Contribution graph](https://ghchart.rshah.org/sudsho)](https://github.com/sudsho)
 
-## 🎯 Currently Open to Opportunities
+[![GitHub Streak](https://streak-stats.demolab.com/?user=sudsho&theme=dark&hide_border=true)](https://github.com/sudsho)
 
-Actively looking for **full-time Machine Learning, Deep Learning, Reinforcement Learning, LLM / GenAI, Applied Scientist, Research Scientist, AI Engineer, or ML Engineer** roles. **Available immediately.**
-
-I work across the stack: classical ML, deep learning, computer vision, NLP, LLMs and agents, multi-agent RL, causal inference, MLOps, and large-scale optimization. Comfortable in industrial research labs, product ML teams, applied AI startups, and platform / infra roles. Open to anything where ML drives real impact.
-
-📍 **Open to**: full-time, US-based or remote. **Visa**: F1 → OPT/STEM-OPT, H1B-ready. **Available**: immediately.
-📬 **Reach me**: `sudhanshu.iit.bit@gmail.com`
+</div>
 
 ---
 
-## 📊 Impact Highlights
+## 🫀 What I'm Working On
+
+I'm a **Senior Data Scientist at Michigan Medicine** (University of Michigan), working on **AI for ECG**: deep learning models built on electrocardiogram data. I bring my background in reinforcement learning, causal ML, and production MLOps to clinical AI.
+
+---
+
+## 👋 About Me
+
+PhD in Industrial & Systems Engineering from the **University of Louisville** (2026), on an **NSF-funded IBM GOALI** project. My dissertation, *"Hierarchical Multi-Agent Reinforcement Learning for Quality-Aware Intelligent Distributed Manufacturing"*, built a three-level AI framework validated on real semiconductor server-line data.
+
+Before the PhD: **Applied AI Researcher at UPES** (Aug 2019 - Jan 2024), **Senior Research Associate at IIM Ahmedabad** on the Nykaa Chair project (2023-2024), **Project Scientist at ISRO** on geospatial AI (2018-2019), **Data Scientist at Maven General Contracting L.L.C.** (Jun 2016 - Jul 2017). MTech from **IIT Dhanbad**, BE from **BIT Mesra**, AI/ML PG program from **UT Austin**.
+
+I own the full pipeline: research design, data engineering, model training, large-scale evaluation, deployment.
+
+### 💼 Experience
+
+- **Senior Data Scientist** · Michigan Medicine · current
+- **PhD Researcher** · University of Louisville (NSF + IBM GOALI) · Aug 2024 - 2026
+- **Senior Research Associate** · IIM Ahmedabad (Nykaa Chair) · 2023 - 2024
+- **Applied AI Researcher** · UPES School of Computer Science · Aug 2019 - Jan 2024
+- **Project Scientist** · ISRO · 2018 - 2019
+- **Data Scientist** · Maven General Contracting L.L.C. · Jun 2016 - Jul 2017
+
+---
+
+## 📚 Selected Publications
+
+- **CF-MARL-SMV2D**: Counterfactual Multi-Agent RL for Causal Defect Analysis in Manufacturing *(IJPR, 2026)*
+- **HMARL**: Hierarchical Multi-Agent RL for Distributed Production Management *(IISE Annual Conference 2026, accepted)*
+- **LGRGANN**: Cost-Sensitive Bayesian Optimization with Label Reconstruction under 20%+ Missing Labels *(Expert Systems with Applications, under review)*
+- **LHAC**: Lexicographic Hierarchical Actor-Critic for Quality-Aware Job-Shop Scheduling *(under prep)*
+- Human Settlement Detection Using SAR-Optical Data Fusion *(IISE Annual Conference 2026 proceedings)*
+- Integrated ML Approach for Defect Analysis in Semiconductor Industry *(IISE 2025)*
+- Hybrid RL + CPLEX Warm-Start for Capacity-Stressed Job-Shop Scheduling *(IISE Transactions, in revision)*
+- Reinforcement Learning for Pricing Decisions on Nykaa's $7B+ E-commerce Platform *(IIM Ahmedabad working paper)*
+
+[Full list on Google Scholar →](https://scholar.google.com/citations?user=hu5imaoAAAAJ&hl=en)
+
+---
+
+<details>
+<summary><b>🔬 PhD Research Highlights</b></summary>
 
 | | |
 |---|---|
 | **Within 0.44% of ILP** on 500-order manufacturing schedule (HMARL) | **8.08% cost reduction** on distributed manufacturing operations |
 | **96.1% accuracy** on CF-MARL defect prediction | **62.5% SHD reduction** vs 8 SOTA methods on causal DAG discovery |
 | **500K+ transaction records** analyzed on Nykaa's $7B+ platform | **22% → 13% MAPE** improvement on demand forecasting |
-| **8+ years** research and industry experience | **Fortune 500 manufacturing data** (IBM GOALI) validation |
-
-Every flagship system in my dissertation runs against real Fortune 500 manufacturing data, not toy benchmarks.
-
----
-
-## 👋 About Me
-
-PhD candidate in Industrial & Systems Engineering at the **University of Louisville**, on an **NSF-funded IBM GOALI** project. My dissertation is *"Hierarchical Multi-Agent Reinforcement Learning for Quality-Aware Intelligent Distributed Manufacturing"*, a three-level AI framework validated on real semiconductor server-line data.
-
-Before the PhD: **Applied AI Researcher at UPES** (Aug 2019 - Jan 2024), **Senior Research Associate at IIM Ahmedabad** on the Nykaa Chair project (2023-2024), **Project Scientist at ISRO** on geospatial AI (2018-2019), **Data Scientist at Maven General Contracting L.L.C.** (Jun 2016 - Jul 2017). MTech from **IIT Dhanbad**, BE from **BIT Mesra**, AI/ML PG program from **UT Austin**.
-
-I own the full pipeline: research design, data engineering, model training, large-scale evaluation, deployment. I write papers and ship code in the same week.
-
----
-
-## 🔬 Research Pillars
 
 **Reinforcement Learning at Production Scale**: Multiple deep RL frameworks (CF-MARL-SMV2D, LGRGANN, LHAC, HMARL) validated end-to-end on Fortune 500 manufacturing data. Near-optimal on realistic instances (within 0.44% of ILP on 500-order schedules) at production runtime.
 
@@ -70,26 +86,28 @@ I own the full pipeline: research design, data engineering, model training, larg
 
 **Multi-Agent Systems**: Hierarchical multi-agent RL (HMARL) coordinating product, factory, and system levels. 8.08% cost reduction, near-ILP quality at scale.
 
----
+</details>
 
-## 🛠 Tech Stack
+<details>
+<summary><b>🛠 Tech Stack</b></summary>
 
-**Languages**: Python (expert), C++, Go, SQL, MATLAB, LaTeX
-**ML/DL**: PyTorch, TensorFlow, JAX, scikit-learn, XGBoost, LightGBM
-**RL**: Stable-Baselines3, Gymnasium, PettingZoo, Ray RLlib, TRL (GRPO/PPO/DPO)
-**LLMs / GenAI**: HuggingFace Transformers, LangChain, LangGraph, vLLM, Pydantic AI, instructor
-**MLOps / Serving**: FastAPI, Streamlit, Docker, Kubernetes, KServe, Triton, MLflow, W&B, BentoML
-**Causal / OR**: DoWhy, EconML, NetworkX, CPLEX, Gurobi, scipy.optimize
-**Data**: pandas, NumPy, Polars, PySpark, DuckDB, Postgres, Redis, ChromaDB, FAISS
-**Cloud**: AWS (Lambda, SageMaker, ECS, EC2, S3), GCP, Terraform, ArgoCD
-**Vision**: OpenCV, MONAI, segmentation_models_pytorch, open_clip, YOLO, Faster R-CNN
-**NLP / Speech**: spaCy, NLTK, sentence-transformers, faster-whisper
+- **Languages**: Python (expert), C++, Go, SQL, MATLAB, LaTeX
+- **ML/DL**: PyTorch, TensorFlow, JAX, scikit-learn, XGBoost, LightGBM
+- **RL**: Stable-Baselines3, Gymnasium, PettingZoo, Ray RLlib, TRL (GRPO/PPO/DPO)
+- **LLMs / GenAI**: HuggingFace Transformers, LangChain, LangGraph, vLLM, Pydantic AI, instructor
+- **MLOps / Serving**: FastAPI, Streamlit, Docker, Kubernetes, KServe, Triton, MLflow, W&B, BentoML
+- **Causal / OR**: DoWhy, EconML, NetworkX, CPLEX, Gurobi, scipy.optimize
+- **Data**: pandas, NumPy, Polars, PySpark, DuckDB, Postgres, Redis, ChromaDB, FAISS
+- **Cloud**: AWS (Lambda, SageMaker, ECS, EC2, S3), GCP, Terraform, ArgoCD
+- **Vision**: OpenCV, MONAI, segmentation_models_pytorch, open_clip, YOLO, Faster R-CNN
+- **NLP / Speech**: spaCy, NLTK, sentence-transformers, faster-whisper
 
----
+</details>
 
-## 🚀 Selected Projects
+<details>
+<summary><b>🚀 Selected Projects</b> (60+ repos across ML, deep learning, RL, LLMs and MLOps)</summary>
 
-A curated view. Each links to the repo README with problem statement, dataset, approach, and how to run.
+Each links to the repo README with problem statement, dataset, approach, and how to run.
 
 ### Reinforcement Learning & Multi-Agent
 
@@ -146,24 +164,10 @@ A curated view. Each links to the repo README with problem statement, dataset, a
 |---|---|
 | 🧩 [**leetcode-solutions**](https://github.com/sudsho/leetcode-solutions) - LeetCode practice over the years. | 🧪 [**ml-experiments**](https://github.com/sudsho/ml-experiments) - Notebooks tracking the ML field from sklearn to modern agents. |
 
----
+</details>
 
-## 📚 Selected Publications
-
-- **CF-MARL-SMV2D**: Counterfactual Multi-Agent RL for Causal Defect Analysis in Manufacturing *(IJPR, 2026)*
-- **HMARL**: Hierarchical Multi-Agent RL for Distributed Production Management *(IISE Annual Conference 2026, accepted)*
-- **LGRGANN**: Cost-Sensitive Bayesian Optimization with Label Reconstruction under 20%+ Missing Labels *(Expert Systems with Applications, under review)*
-- **LHAC**: Lexicographic Hierarchical Actor-Critic for Quality-Aware Job-Shop Scheduling *(under prep)*
-- Human Settlement Detection Using SAR-Optical Data Fusion *(IISE Annual Conference 2026 proceedings)*
-- Integrated ML Approach for Defect Analysis in Semiconductor Industry *(IISE 2025)*
-- Hybrid RL + CPLEX Warm-Start for Capacity-Stressed Job-Shop Scheduling *(IISE Transactions, in revision)*
-- Reinforcement Learning for Pricing Decisions on Nykaa's $7B+ E-commerce Platform *(IIM Ahmedabad working paper)*
-
-[Full list on Google Scholar →](https://scholar.google.com/citations?user=hu5imaoAAAAJ&hl=en)
-
----
-
-## 🎓 Education
+<details>
+<summary><b>🎓 Education</b></summary>
 
 | Degree | Institution | Year |
 |---|---|---|
@@ -173,19 +177,10 @@ A curated view. Each links to the repo README with problem statement, dataset, a
 | **MTech**, Computer Science & Engineering | IIT Dhanbad, India | 2017 - 2019 |
 | **BE**, Computer Science | BIT Mesra, India | 2012 - 2016 |
 
----
+</details>
 
-## 💼 Experience
-
-- **PhD Researcher** · University of Louisville (NSF + IBM GOALI) · Aug 2024 - present
-- **Senior Research Associate** · IIM Ahmedabad (Nykaa Chair) · 2023 - 2024
-- **Applied AI Researcher** · UPES School of Computer Science · Aug 2019 - Jan 2024
-- **Project Scientist** · ISRO · 2018 - 2019
-- **Data Scientist** · Maven General Contracting L.L.C. · Jun 2016 - Jul 2017
-
----
-
-## 🏆 Awards & Service
+<details>
+<summary><b>🏆 Awards & Service</b></summary>
 
 - **Outstanding Service Award**, ISE Dept., University of Louisville (2026) - *top 2 of all graduate students*
 - **ASQ Section 912 Scholarship** (2025) - research potential in Quality Engineering
@@ -195,13 +190,12 @@ A curated view. Each links to the repo README with problem statement, dataset, a
 - **GATE Fellowship**, 96+ percentile (IIT Dhanbad seat)
 - **NTSE Scholar**, Government of India
 
----
+</details>
 
-## 📈 GitHub Activity
+<details>
+<summary><b>📊 More GitHub Stats</b></summary>
 
 <div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sudsho&theme=dark&hide_border=true)](https://github.com/sudsho)
 
 [![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sudsho&theme=github_dark)](https://github.com/sudsho)
 
@@ -211,14 +205,15 @@ A curated view. Each links to the repo README with problem statement, dataset, a
 
 </div>
 
+</details>
+
 ---
 
 <div align="center">
 
-### Hiring? Let's talk.
+### Let's connect
 
-📧 [sudhanshu.iit.bit@gmail.com](mailto:sudhanshu.iit.bit@gmail.com)
-[Portfolio](https://sudsho.github.io) · [LinkedIn](https://linkedin.com/in/sudhanshusri) · [Google Scholar](https://scholar.google.com/citations?user=hu5imaoAAAAJ&hl=en)
+📧 [sudhanshu.iit.bit@gmail.com](mailto:sudhanshu.iit.bit@gmail.com) · [Portfolio](https://sudsho.github.io) · [LinkedIn](https://linkedin.com/in/sudhanshusri) · [Google Scholar](https://scholar.google.com/citations?user=hu5imaoAAAAJ&hl=en)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=sudsho&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/sudsho)
 
