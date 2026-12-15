@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Sudhanshu Srivastava
+# Hi, I'm Dr. Sudhanshu Srivastava
 
 ### Senior Data Scientist @ Michigan Medicine · Foundation AI Models for ECG
 
@@ -32,20 +32,98 @@ I'm a **Senior Data Scientist at Michigan Medicine**, where I'm developing **fou
 
 ## 👋 About Me
 
-PhD in Industrial & Systems Engineering from the **University of Louisville** (2026), on an **NSF-funded IBM GOALI** project. My dissertation, *"Hierarchical Multi-Agent Reinforcement Learning for Quality-Aware Intelligent Distributed Manufacturing"*, built a three-level AI framework validated on real semiconductor server-line data.
+PhD in Industrial & Systems Engineering from the **University of Louisville** (2026), where I worked as an **AI Engineer (GRA)** on the **IBM-UofL** project (NSF-funded IBM GOALI). My dissertation, *"Hierarchical Multi-Agent Reinforcement Learning for Quality-Aware Intelligent Distributed Manufacturing"*, built a three-level AI framework validated on real semiconductor server-line data.
 
-Before the PhD: **Applied AI Researcher at UPES** (Aug 2019 - Jan 2024), **Senior Research Associate at IIM Ahmedabad** on the Nykaa Chair project (2023-2024), **Project Scientist at ISRO** on geospatial AI (2018-2019), **Data Scientist at Maven General Contracting L.L.C.** (Jun 2016 - Jul 2017). MTech from **IIT Dhanbad**, BE from **BIT Mesra**, AI/ML PG program from **UT Austin**.
+Earlier degrees: MTech from **IIT Dhanbad**, BE from **BIT Mesra**, and an AI/ML PG program from **UT Austin**.
 
 I own the full pipeline: research design, data engineering, model training, large-scale evaluation, deployment.
 
-### 💼 Experience
+---
 
-- **Senior Data Scientist** · Michigan Medicine · current
-- **PhD Researcher** · University of Louisville (NSF + IBM GOALI) · Aug 2024 - 2026
-- **Senior Research Associate** · IIM Ahmedabad (Nykaa Chair) · 2023 - 2024
-- **Applied AI Researcher** · UPES School of Computer Science · Aug 2019 - Jan 2024
-- **Project Scientist** · ISRO · 2018 - 2019
-- **Data Scientist** · Maven General Contracting L.L.C. · Jun 2016 - Jul 2017
+## 💼 Experience
+
+**Senior Data Scientist** · Michigan Medicine · Dec 2026 - Present<br>
+*Full-time · Ann Arbor, Michigan, United States*
+
+<details open>
+<summary><b>AI Engineer (GRA)</b> · IBM-UofL · Aug 2024 - Oct 2026</summary>
+
+*Full-time · Kentucky, United States · Hybrid*
+
+- Deployed a three-level closed-loop AI decision platform in production at IBM Poughkeepsie, cutting causal-graph error 62.5% versus eight state-of-the-art baselines at 96.1% decision accuracy, by fusing counterfactual multi-agent RL, constraint-aware RL scheduling and multi-site MARL.
+- Raised scheduling completion to 98.5% with 60x to 110x faster inference and cut multi-site operating cost 8.1%, within 0.4% of the exact integer-programming benchmark, by designing a lexicographic hierarchical actor-critic and a hierarchical MARL coordinator.
+- Architected a production multi-agent healthcare platform with Gresham Smith and UofL Healthcare, sustaining roughly 500 concurrent sessions, 100,000 governed tool calls per day and over 99.9% availability across 10 to 12 agents and 30 to 40 MCP tools on PHI.
+- Raised grounded-answer accuracy from 78% to 92% and cut expert research time 43% on that engagement, by building a RAG and knowledge-graph assistant with hybrid retrieval, reranking, enforced citations and automated faithfulness evaluation.
+- Held over 99% authorization and audit coverage across 1 to 2 million agent operations with zero unauthorized accesses in 2,000+ negative tests, by implementing OAuth 2.0 token exchange, scoped delegation, RBAC/ABAC and HIPAA and NIST 800-53 audit logging.
+- Cut model-release cycles from three weeks to five days and production defects 35%, by standardizing FastAPI services, golden-dataset regression gates, MLflow tracking, Docker packaging and canary rollout on Kubernetes.
+- Improved video-generation FVD roughly 15 to 25% over the pretrained baseline, by fine-tuning latent video diffusion transformers on 100K to 500K clips across 16 to 32 GPUs and 2 to 4 nodes with FSDP, DeepSpeed ZeRO-3 and NCCL.
+- Improved LLM task success from 58% to 72% and cut reward-versus-task mismatch 35%, by training a reward model on 30K preference pairs and controlling reward hacking with KL regularization, reward ensembles and verifier rewards.
+
+</details>
+
+<details>
+<summary><b>AI Consultant</b> · Hope and Dreams Trust · Feb 2024 - Jun 2024</summary>
+
+- Cut document-processing time 72% across 100,000+ scholarship application, academic, financial and identity records, by building an OCR, semantic-classification and schema-driven entity-extraction pipeline on FastAPI with bounding-box provenance and risk-based human-review routing.
+- Raised retrieval recall from 68% to 87% on a golden query-to-evidence set, by combining BM25 and dense retrieval with reciprocal rank fusion, metadata filtering, structure-aware chunking and second-stage reranking.
+- Cut model and index refresh from two days to three hours and saved 18+ review hours weekly, by automating a versioned training pipeline on AWS SageMaker, Glue, SQL and MLflow with data-quality gates, incremental re-indexing and automatic regression comparison against production.
+- Sustained 99.9% availability and cut p95 inference latency 38%, by moving OCR to asynchronous queue workers, persisting models at worker start, adding version-keyed Redis caching, batching embeddings and autoscaling each service on its own workload signal in Kubernetes.
+- Detected 7% model drift within 24 hours and cut incident diagnosis from six hours to under one, by instrumenting feature-distribution monitoring, data-quality checks, structured logging and automated alerting.
+
+</details>
+
+<details>
+<summary><b>Senior AI Research Associate</b> · Indian Institute of Management Ahmedabad · Aug 2023 - Dec 2023</summary>
+
+*Full-time · Gujarat, India · Hybrid*
+
+- Improved demand-forecast MAPE from roughly 22% to 13% across 500,000+ live transactions (Nykaa) and 500+ product categories on an industry research engagement with Nykaa, by engineering lag, rolling, price, promotion and hierarchical category features and ensembling gradient-boosted and time-series models under rolling-origin backtesting.
+- Removed a systematic downward forecast bias, by separating genuine zero demand from stockout-driven zero sales and reconciling SKU forecasts against category-level totals.
+- Built a synthetic evaluation corpus of 100K to 500K multi-turn conversations spanning 100 to 300 labelled intents, by generating from structured persona and scenario templates including adversarial and underspecified cases.
+- Reached roughly 75 to 85% agreement with human preference judgments and 0.80 to 0.90 Spearman correlation with the reference ranking, by implementing ELO-style pairwise evaluation with randomized position order, hidden model identity and difficulty-stratified comparisons.
+- Closed the synthetic-to-real gap to a real-versus-synthetic discrimination AUROC of roughly 0.50 to 0.60, by measuring Jensen-Shannon divergence and Wasserstein distance per intent and iteratively resampling generation toward the target distribution.
+
+</details>
+
+<details>
+<summary><b>Applied AI Researcher</b> · UPES · Aug 2019 - Jul 2023</summary>
+
+*Full-time · Uttarakhand, India · On-site*
+
+- Achieved roughly 0.92 ROC-AUC and cut manual investigation workload 35% on 5 to 10 million CMS Medicare claim lines, by combining gradient-boosted risk scoring, unsupervised anomaly detection and provider-beneficiary graph analysis with a policy-grounded LLM explanation layer.
+- Improved CT segmentation to roughly 0.90 to 0.92 mean Dice across 15,000 to 20,000 studies and reached 0.94 to 0.96 patient-level AUROC on 5,000 to 8,000 whole-slide images, in a UPES and AIIMS Rishikesh clinical AI collaboration using PyTorch, MONAI, DICOMweb, OpenSlide and attention-based multiple-instance learning.
+- Cut 15-minute-ahead load-forecast RMSE 18% and simulated DER operating cost 8% while holding over 99% of bus voltages in range, by building AI forecasting and constrained dispatch validated on IEEE 13 to 123-node feeders and IEEE 14 to 118-bus cases in pandapower and OpenDSS.
+- Reached roughly 85 to 91% end-to-end accuracy on grid-operations queries, by building a retrieval-augmented operator assistant that turns questions into schema-validated power-flow and contingency function calls so numbers come from simulators, not the model.
+- Achieved roughly 0.91 to 0.94 macro AUROC on 20,000 to 100,000 12-lead ECG recordings, 3 to 5 points over a CNN baseline, by building filtering, beat-detection and augmentation pipelines feeding 1D ResNet and self-supervised transformer encoders.
+- Improved degraded-visibility detection recall 10 to 15 points over RGB-only perception at 20 to 30 FPS, by engineering ROS 2 and PX4 RGB-thermal fusion on 8 to 12 Jetson Orin UAV platforms with CUDA and TensorRT across 300 to 500 flight hours.
+- Raised conversational task accuracy from 74% to 91% and cut response latency 58%, by applying transformer models, retrieval augmentation, intent routing and inference optimization.
+- Shipped five AI systems to 400+ users and secured three Government of India software copyrights, by leading 10 applied-AI programs and eight technical teams.
+
+</details>
+
+<details>
+<summary><b>Scientist (D)</b> · Indian Institute of Remote Sensing (IIRS), Indian Space Research Organization (ISRO) · May 2018 - Jul 2019</summary>
+
+*Uttarakhand, India · On-site*
+
+- Worked as a Scientist at India's national space agency (ISRO), developing machine learning models for geospatial intelligence and remote sensing data analysis.
+- Applied ArcGIS, remote sensing pipelines, and ML algorithms to extract actionable insights from satellite imagery.
+- Developed a SAR-optical data fusion pipeline (Sentinel-1 + Sentinel-2) for human settlement detection; improved class separability from TD=1.025 to TD=1.93 (+88%), achieving 92% classification accuracy (κ=0.90) on government-funded geospatial project
+
+</details>
+
+<details>
+<summary><b>Data Scientist</b> · Maven General Contracting L.L.C. · Jun 2016 - Jul 2017</summary>
+
+*Full-time · Abu Dhabi Emirate, United Arab Emirates · On-site*
+
+- Achieved 92% predictive-maintenance accuracy and cut unplanned equipment downtime 18%, supporting roughly AED 3.5 million in annual savings, by engineering vibration, thermal, electrical and maintenance-history features into gradient-boosted failure models with time-separated validation and leakage control.
+- Surfaced developing failures with no labelled precedent, by adding an asset-level anomaly layer over per-equipment baselines and tuning alert thresholds on warning lead time rather than classification accuracy alone.
+- Cut the time from detecting abnormal equipment behaviour to initiating the right maintenance action 70%, by exposing risk scores through REST APIs and building a ranked fleet dashboard with feature-level explanations, baseline comparisons and recommended actions.
+- Improved demand and resource forecast accuracy 15% and cut planning time from two days to three hours, by automating Python and SQL feature, training, validation and inference pipelines.
+- Cut data-processing latency from 24 hours to 40 minutes at 99.5% pipeline reliability, by moving to incremental processing with automated validation.
+
+</details>
 
 ---
 
